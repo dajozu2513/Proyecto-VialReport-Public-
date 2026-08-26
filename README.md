@@ -2,9 +2,6 @@
 
 Android mobile application for citizen reporting of road incidents, with a REST backend and AI-based photo validation. Citizens report issues (potholes, damaged traffic lights, flooding, etc.), administrators manage the status of each report, and work crews handle resolution.
 
-**Deployed backend:** https://proyecto-vialreport-8it4.onrender.com/
-**Repository:** https://github.com/dajozu2513/Proyecto-VialReport
-
 ---
 
 ## Stack
@@ -125,5 +122,5 @@ Dark Jade color palette: `#2D6A4F` (primary), `#F1EFE8` (background), with dark 
 
 ---
 
-Developed by **Joel Soto**
+Developed by **David Joel Soto Zuñiga**
 Course: Mobile Platforms — Universidad Nacional de Costa Rica, 2026
